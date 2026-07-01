@@ -1,0 +1,5 @@
+matplotlib
+chardet
+PyPDF2
+python-docx
+openpyxl
